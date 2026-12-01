@@ -1,9 +1,9 @@
 cask "rapidraw-tethering" do
   arch arm: "macos-15_aarch64", intel: "macos-15-intel_x64"
 
-  version "1.7.1"
-  sha256 arm:   "7895471c56a9d5073d6adfd67277439b5af59d14af025914f181f6d227c8fd51",
-         intel: "3090e5d0088f24c1925b5e7fe319eb5e3dcace21bc416ed2ceb016cfe3c3b9d7"
+  version "1.7.2"
+  sha256 arm:   "d1ab3615652cbf42f94369c64989b654ecb4e6442c8b3d77305ba880125c3c1c",
+         intel: "c89eb7d5d887c12dad2d6fc85854fb30f2b07c90045fc87013f3aeac939a9d6a"
 
   url "https://github.com/CyberTimon/RapidRAW/releases/download/v#{version}/02_tethering_RapidRAW_v#{version}_#{arch}.dmg"
   name "RapidRAW"
