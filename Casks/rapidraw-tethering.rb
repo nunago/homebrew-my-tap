@@ -15,8 +15,8 @@ cask "rapidraw-tethering" do
   end
 
   conflicts_with cask: "rapidraw"
+  depends_on arch: :arm64
   depends_on formula: "libgphoto2"
-  depends_on arch: :arm
   depends_on macos: :ventura
 
   app "RapidRAW.app"
