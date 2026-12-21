@@ -1,9 +1,8 @@
 cask "rapidraw-tethering" do
-  arch arm: "macos-15_aarch64", intel: "macos-15-intel_x64"
+  arch arm: "macos-15_aarch64"
 
-  version "1.7.3"
-  sha256 arm:   "cd3214ff85542aaec29e3d51c711a97b387491231e25277c4431294bd3f9d166",
-         intel: "60172f04b46aa4b32cea1aa6dd7c8d068f36fc614d65b6535450e3793d96a37e"
+  version "1.7.4"
+  sha256 "b56d7a406fb200febef35608c5015b772fa510149cccd7d567625b0c9c093a1c"
 
   url "https://github.com/CyberTimon/RapidRAW/releases/download/v#{version}/02_tethering_RapidRAW_v#{version}_#{arch}.dmg"
   name "RapidRAW"
@@ -17,6 +16,7 @@ cask "rapidraw-tethering" do
 
   conflicts_with cask: "rapidraw"
   depends_on formula: "libgphoto2"
+  depends_on arch: :arm
   depends_on macos: :ventura
 
   app "RapidRAW.app"
